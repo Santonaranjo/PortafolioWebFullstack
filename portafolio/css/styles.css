@@ -417,3 +417,6 @@ h1, h2, h3, h4 { font-family: var(--fuente-titulos); line-height: 1.2; }
   .formulario__fila { grid-template-columns: 1fr; }
   .formulario__enviar { align-self: stretch; }
 }
+
+/* Oculta el badge de Netlify */
+#nl-badge-frame { display: none !important; }
