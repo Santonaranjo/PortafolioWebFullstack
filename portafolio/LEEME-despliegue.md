@@ -32,3 +32,5 @@ Luego **Deploys → Trigger deploy** para que la función las tome.
 ## 4. Probar
 1. Abrir el sitio, ir a **Contacto** y enviar un mensaje.
 2. En Supabase: **Table Editor → contactos** debe aparecer el registro.
+
+
