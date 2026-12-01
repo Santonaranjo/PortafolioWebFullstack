@@ -367,3 +367,53 @@ h1, h2, h3, h4 { font-family: var(--fuente-titulos); line-height: 1.2; }
   .proyectos { grid-template-columns: 1fr; }
   .proyecto__enlaces .boton { flex: 1; text-align: center; }
 }
+
+/* ---------- HU16 · Formulario de contacto ---------- */
+.formulario {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.formulario__fila {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.formulario__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.formulario__campo label { font-weight: 500; color: var(--primario); }
+.formulario__campo input,
+.formulario__campo textarea {
+  font: inherit;
+  color: var(--texto);
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 10px 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.formulario__campo textarea { resize: vertical; min-height: 120px; }
+.formulario__campo input:focus,
+.formulario__campo textarea:focus {
+  outline: none;
+  border-color: var(--acento);
+  box-shadow: 0 0 0 3px rgba(0, 180, 216, 0.2);
+}
+.formulario__campo--error input,
+.formulario__campo--error textarea { border-color: #C0392B; }
+.formulario__error { color: #C0392B; font-size: 0.85rem; min-height: 1em; }
+.formulario__trampa { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.formulario__enviar { align-self: flex-start; border: 0; cursor: pointer; font: inherit; font-weight: 500; padding: 10px 24px; }
+.formulario__enviar:disabled { opacity: 0.6; cursor: wait; }
+.formulario__estado { font-weight: 500; }
+.formulario__estado--ok { color: #2E7D32; }
+.formulario__estado--error { color: #C0392B; }
+
+@media (max-width: 640px) {
+  .formulario__fila { grid-template-columns: 1fr; }
+  .formulario__enviar { align-self: stretch; }
+}

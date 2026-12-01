@@ -25,6 +25,7 @@
         <li><a href="#sobre-mi">Sobre mí</a></li>
         <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
       </ul>
     </div>
   </nav>
@@ -209,12 +210,43 @@
         </div>
       </div>
     </section>
+    <!-- HU16 · Formulario de contacto con base de datos -->
+    <section class="seccion seccion--alterna" id="contacto">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Contacto</h2>
+        <p class="seccion__intro">¿Tienes un proyecto o una oportunidad? Escríbeme y te respondo pronto.</p>
+        <form class="formulario" id="formulario-contacto" novalidate>
+          <div class="formulario__fila">
+            <div class="formulario__campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" maxlength="100" autocomplete="name" required>
+              <span class="formulario__error" id="error-nombre"></span>
+            </div>
+            <div class="formulario__campo">
+              <label for="correo">Correo</label>
+              <input id="correo" name="correo" type="email" maxlength="150" autocomplete="email" required>
+              <span class="formulario__error" id="error-correo"></span>
+            </div>
+          </div>
+          <div class="formulario__campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" maxlength="1000" required></textarea>
+            <span class="formulario__error" id="error-mensaje"></span>
+          </div>
+          <!-- Campo trampa para bots: las personas no lo ven -->
+          <input class="formulario__trampa" name="sitio_web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="boton boton--primario formulario__enviar" type="submit">Enviar mensaje</button>
+          <p class="formulario__estado" id="estado-contacto" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="pie">
-    <p>© 2026 Alex Morales · Portafolio fullstack · Versión Sprint 2</p>
+    <p>© 2026 Alex Morales · Portafolio fullstack</p>
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/contacto.js"></script>
 </body>
 </html>
